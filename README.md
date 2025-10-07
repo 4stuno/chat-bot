@@ -1,4 +1,11 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Onboarding Chatbot Frontend
+
+A responsive onboarding chatbot application built with Next.js and Mantine UI. This application provides two user roles:
+
+- **Visitor**: Users who interact with the chatbot to complete the onboarding process
+- **HR**: Administrators who can configure the chatbot flow, manage users, and organization settings
+
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app) and using [Mantine UI](https://mantine.dev/) for the interface.
 
 ## Getting Started
 
@@ -16,18 +23,40 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Authentication System**: Login with role selection (Visitor/HR)
+- **Responsive Design**: Works on mobile, tablet, and desktop
+- **Visitor Interface**: Interactive chatbot with multiple-choice options
+- **HR Dashboard**: 
+  - Chatbot configuration with visual flow editor
+  - User management
+  - Organization settings
 
-## Learn More
+## Demo Accounts
 
-To learn more about Next.js, take a look at the following resources:
+Use these accounts to test the application:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Visitor**: visitor@example.com / password
+- **HR**: hr@example.com / password
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a custom font family.
+
+## Project Structure
+
+- `/src/app`: Next.js application pages
+- `/src/contexts`: React context providers for auth and chatbot
+- `/src/types`: TypeScript type definitions
+- `/src/data`: Mock data for the chatbot
+- `/src/hooks`: Custom React hooks
+- `/src/utils`: Utility functions
+
+## Technologies Used
+
+- **Next.js**: React framework for server-rendered applications
+- **Mantine UI**: Component library with hooks
+- **TypeScript**: Type-safe JavaScript
+- **Context API**: State management
 
 ## Deploy on Vercel
 
